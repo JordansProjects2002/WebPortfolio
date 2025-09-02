@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export default function Navbar() {
  return (
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <nav class="navbar navbar-expand-lg" style={{backgroundColor: "#e1f1d1ff"}}>
   <div class="container-fluid">
     <Link href="/" class="navbar-brand" >Home</Link>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">

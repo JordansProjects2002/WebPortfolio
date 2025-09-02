@@ -18,7 +18,10 @@ return (
     <div class="card">
       <img src="/Seneca.jpeg" class="card-img-top" alt="..." style={{width: '270px', height: '150px'}}/>
       <div class="card-body">
-        <h5 class="card-title">Seneca College Graduate</h5>
+        <h5 class="card-title"> 
+          Seneca College
+
+        </h5>
         <p class="card-text">Graduated with a advanced diploma of computer programming and analysis  </p>
       </div>
     </div>
@@ -27,7 +30,7 @@ return (
     <div class="card">
       <img src="/Mayfield.jpeg" class="card-img-top" alt="..." style={{width: '270px', height: '150px'}} />
       <div class="card-body">
-        <h5 class="card-title">Mayfield Secondary School Graduate</h5>
+        <h5 class="card-title"> Mayfield Secondary School Graduate </h5>
         <p class="card-text">Graduated with a diploma from mayfield seecondary school</p>
       </div>
     </div>

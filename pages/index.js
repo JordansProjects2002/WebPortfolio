@@ -17,8 +17,11 @@ export default function Home() {
 <br>
 </br>
 
-<p style={{marginLeft: '25px'}}>
- Motivated and detail-oriented Computer Programming and Analysis graduate with strong foundation in software development, database management, and problem-solving. Excited to apply the skills I have acquired while expanding professional experience in a collaborative environment
+<h2 style={{marginLeft: '25px'}}> About Me </h2>
+
+<p style={{marginLeft: '37px', marginRight: '600px'}}>
+ Motivated and detail-oriented Computer Programming and Analysis graduate with strong foundation in software development, database management, and problem-solving. Excited to 
+ apply the skills I have acquired while expanding professional experience in a collaborative environment
 
 </p>
 
@@ -50,7 +53,7 @@ export default function Home() {
   <div class="col">
     <div class="card">
       <div class="card-body">
-        <h5 class="card-title"> <b>COMPUTER PROGRAMMING AND ANALYSIS | SENECA COLLEGE</b></h5>
+        <h5 class="card-title"> <b>Tech Skills</b></h5>
         <p class="card-text">
 - Graduate of class 2025 <br></br>
 - Created Java script programs using visual Studio Code<br></br>
@@ -80,9 +83,9 @@ export default function Home() {
   </div>
   <div class="col">
     <div class="card">
-      <img src="/next.jpg" class="card-img-top" alt="..." style={{width: '270px', height: '170px'}} />
+      <img src="/React.jpg" class="card-img-top" alt="..." style={{width: '270px', height: '170px'}} />
       <div class="card-body">
-        <h5 class="card-title">Next.js</h5>
+        <h5 class="card-title">React</h5>
       </div>
     </div>
   </div>
